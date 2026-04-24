@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.main {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.img1 {
+    min-width: 811px;
+    height: 125px;
+    background-color: #D9D9D9;
+    color: red;
+    font-size: 1.3em;
+    padding-top: 50px;
+    border: solid 5px black;
+}
+
+.img2 {
+    min-width: 811px;
+    height: 125px;
+    background-color: #6B1C9B;
+    color: white;
+    font-size: 1.3em;
+    letter-spacing: 5px;
+    padding-top: 50px;
+    border: solid 5px black;
+}
+
+.img3 {
+    background-image: url(../img/imagem\ aleatória.jpg);
+    min-width: 811px;
+    height: 125px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 96px;
+    border: solid 5px black;
+    text-align: center;
+    color: white;
+    font-weight: bolder;
+    padding-top: 40px;
+    font-size: 2em;
+}
+
+a {
+    padding-left: 50px;
+}

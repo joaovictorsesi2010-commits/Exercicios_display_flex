@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.main {
+    display: flex;
+}
+
+.img1 {
+    width: 530px;
+    height: 585px;
+    display: block;
+    background-color: red;
+}
+
+.img2 {
+    width: 910px;
+    height: 175px;
+    display: block;
+    background-color: black;
+}
